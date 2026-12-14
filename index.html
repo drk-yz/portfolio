@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" href="assets/icons/icond.png" type="image/x-icon">
+    <link rel="icon" href="assets/icons/icond.png" type="image/png">
 </head>
 <body>
 
@@ -37,14 +37,13 @@
     <main>
         <section class="inicio section-limite">
             <div class="inicio-texto">
-                <p class="texto-pequeno">OLÁ, SEJA BEM-VINDO AO MEU PORTFÓLIO</p>
-                <h1>Olá, eu sou<br><span>Derick<span class="ponto">.</span></span></h1>
+                <h1>Olá, eu sou <span>Derick.</span></h1>
                 <p class="descricao-inicio">
-                    Estudante de Desenvolvimento de Sistemas, aprendendo a transformar ideias em projetos através da programação.
+                    Estudo Desenvolvimento de Sistemas e aprendo fazendo projetos pequenos com HTML, CSS, JavaScript e Python.
                 </p>
 
                 <div class="inicio-botoes">
-                    <a href="#projetos" class="botao-principal">Ver meus projetos <span>→</span></a>
+                    <a href="#projetos" class="botao-principal">Ver meus projetos</a>
                     <span class="linha-vertical"></span>
                     <div class="redes-inicio">
                         <a href="https://github.com/drk-yz" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -56,117 +55,88 @@
                         <a href="https://open.spotify.com/user/pfl0jk91jwtk8maymgs9o9jc1?si=d4d3a5ce2a3243e3" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
                             <img src="assets/icons/spotify.svg" alt="">
                         </a>
+                        <a href="https://www.instagram.com/derickl_bjj/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <img src="assets/icons/instagram.svg" alt="">
+                        </a>
                     </div>
-                </div>
-            </div>
-
-            <div class="inicio-visual">
-                <div class="foto-principal"></div>
-                <div class="quadrado-vermelho"></div>
-                <div class="mais">＋</div>
-                <div class="linha-visual"></div>
-                <div class="palavras">
-                    <span>DESENVOLVIMENTO</span>
-                    <span>MÚSICA</span>
-                    <span>ARTE</span>
-                    <span>IDEIAS</span>
                 </div>
             </div>
         </section>
 
         <section class="sobre section-limite" id="sobre">
             <div class="sobre-foto">
-                <div class="foto-eu"></div>
-                <span class="detalhe-foto"></span>
+                <div class="foto-eu" role="img" aria-label="Foto de Derick"></div>
             </div>
 
             <div class="sobre-texto">
                 <h2>Sobre mim</h2>
-                <span class="sublinhado"></span>
                 <p>
-                    Atualmente, estou cursando Desenvolvimento de Sistemas e aprendendo mais sobre programação e desenvolvimento web. Tenho explorado tecnologias como HTML, CSS, JavaScript e Python, colocando em prática o que estudo através de pequenos projetos.
+                    Estudo Desenvolvimento de Sistemas e estou aprendendo desenvolvimento web. Uso HTML, CSS, JavaScript e Python nos meus projetos pequenos e agora estou começando com PostgreSQL.
                 </p>
                 <p>
-                    Fora da programação, gosto de música, cinema, jogos e de explorar diferentes formas de criatividade.
+                    Fora do código, gosto muito de música, cinema e jogos antigos.
                 </p>
             </div>
 
             <div class="habilidades">
                 <h2>O que estou aprendendo</h2>
-                <span class="sublinhado"></span>
 
-                <div class="habilidades-lista">
-                    <div class="habilidade">
-                        <div class="habilidade-icone html">5</div>
-                        <span>HTML</span>
-                    </div>
-                    <div class="habilidade">
-                        <div class="habilidade-icone css">3</div>
-                        <span>CSS</span>
-                    </div>
-                    <div class="habilidade">
-                        <div class="habilidade-icone js">JS</div>
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="habilidade">
-                        <div class="habilidade-icone python">Py</div>
-                        <span>Python</span>
-                    </div>
-                    <div class="habilidade">
-                        <div class="habilidade-icone postgres">P</div>
-                        <span>PostgreSQL</span>
-                    </div>
-                </div>
+                <ul class="habilidades-lista">
+                    <li><img src="assets/icons/html.png" alt="HTML"> HTML</li>
+                    <li><img src="assets/icons/css.png" alt="CSS"> CSS</li>
+                    <li><img src="assets/icons/javascript.png" alt="JavaScript"> JavaScript</li>
+                    <li><img src="assets/icons/python.png" alt="Python"> Python</li>
+                    <li><img src="assets/icons/postgresql.png" alt="PostgreSQL"> PostgreSQL</li>
+                </ul>
             </div>
         </section>
 
         <section class="projetos section-limite" id="projetos">
             <div class="titulo-secao">
-                <div>
-                    <h2>Meus projetos</h2>
-                    <span class="sublinhado"></span>
-                </div>
+                <h2>Meus projetos</h2>
                 <a href="https://github.com/drk-yz?tab=repositories" target="_blank" rel="noopener noreferrer" class="ver-todos">
-                    Ver todos os projetos <span>→</span>
+                    Ver todos no GitHub
                 </a>
             </div>
 
-            <!-- adicionar meus projetos aqui dps -->
+            <div class="projetos-lista">
+                <article class="projeto-card">
+                    <img class="projeto-imagem" src="assets/img/lista.png" alt="Tela do projeto Lista de afazeres, com campo para adicionar tarefas">
+                    <div class="projeto-info">
+                        <h3>Lista de afazeres</h3>
+                        <p>Site para adicionar tarefas e acompanhar quantas estão concluídas e quantas estão pendentes.</p>
+                        <a href="https://github.com/drk-yz/Lista-de-afazeres" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                    </div>
+                </article>
+                <!-- dps adicionar os projetos aqui, so copiar o <article> acima e mudar as informaçoes -->
+            </div>
         </section>
 
         <section class="contato section-limite" id="contato">
-            <div class="contato-texto">
-                <h2>Tem alguma<br>ideia?</h2>
-                <span class="sublinhado"></span>
-                <p>
-                    Estou aberto a conhecer projetos, trocar experiencias e conversar sobre desenvolvimento. Se quiser entrar em contato, pode me encontrar por aqui.
-                </p>
+            <h2>Vamos conversar</h2>
+            <p>
+                Quer falar sobre um projeto ou só trocar ideia? Escreve por e-mail ou chama no Instagram.
+            </p>
 
-                <div class="contato-links">
-                    <a href="https://github.com/drk-yz" target="_blank" rel="noopener noreferrer">
-                        <img src="assets/icons/github.svg" alt=""> GitHub
-                    </a>
-                    <a href="mailto:dericklevif@gmail.com">
-                        <img src="assets/icons/mail.svg" alt=""> E-mail
-                    </a>
-                    <a href="https://open.spotify.com/user/pfl0jk91jwtk8maymgs9o9jc1?si=d4d3a5ce2a3243e3" target="_blank" rel="noopener noreferrer">
-                        <img src="assets/icons/spotify.svg" alt=""> Spotify
-                    </a>
-                </div>
-            </div>
-
-            <div class="contato-visual">
-                <span class="contato-quadrado"></span>
-                <div class="contato-foto">
-                </div>
+            <div class="contato-links">
+                <a href="https://github.com/drk-yz" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/github.svg" alt=""> <span>GitHub</span>
+                </a>
+                <a href="mailto:dericklevif@gmail.com">
+                    <img src="assets/icons/mail.svg" alt=""> <span>E-mail</span>
+                </a>
+                <a href="https://open.spotify.com/user/pfl0jk91jwtk8maymgs9o9jc1?si=d4d3a5ce2a3243e3" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/spotify.svg" alt=""> <span>Spotify</span>
+                </a>
+                    <a href="https://www.instagram.com/derickl_bjj/" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/instagram.svg" alt=""> <span>Instagram</span>
+                </a>
             </div>
         </section>
     </main>
 
     <footer class="section-limite">
-        <p>© 2026 Derick Levi.</p>
-        <span class="estrela">✧</span>
-        <span class="footer-quadrado"></span>
+        <p>© 2026 Derick Levi</p>
     </footer>
 
     <script src="js/script.js"></script>
