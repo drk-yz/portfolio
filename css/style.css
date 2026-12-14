@@ -1,4 +1,4 @@
-/* global */
+/* Configurações gerais */
 
 :root{
     --fundo: #f3f0e9;
@@ -32,7 +32,7 @@ button{
     font: inherit;
 }
 
-/* header */
+/* Cabeçalho */
 
 header{
     width: 100%;
@@ -282,10 +282,10 @@ header{
     min-height: 235px;
 }
 
-.foto-escritorio{
+.foto-eu{
     width: 100%;
     height: 230px;
-    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85');
+    background-image: url('../assets/img/derick.jpg');
     background-size: cover;
     background-position: center;
     filter: grayscale(1);
@@ -624,7 +624,36 @@ footer p span{
     background-color: var(--vermelho);
 }
 
+/* Modo escuro */
+
+body.escuro{
+    --fundo: #171717;
+    --texto: #f2eee7;
+    --texto-secundario: #c6c1b9;
+    --borda: #68645f;
+    --card: #202020;
+    --icone-filtro: invert(1);
+}
+
+:root{
+    --icone-filtro: none;
+}
+
+body.escuro .projeto-card{
+    border-color: var(--borda);
+}
+
+body.escuro .foto-principal{
+    box-shadow: 0 45px 0 -25px #050505;
+}
+
 /* Responsividade */
+
+@media (max-width: 1024px){
+    .palavras{
+        display: none;
+    }
+}
 
 @media (max-width: 900px){
     .inicio{
@@ -638,6 +667,10 @@ footer p span{
 
     .inicio h1 > span{
         letter-spacing: -5px;
+    }
+
+    .palavras{
+        display: none;
     }
 
     .sobre{
@@ -739,11 +772,6 @@ footer p span{
         right: 12%;
         width: 75px;
         height: 55px;
-    }
-
-    .palavras{
-        bottom: 5%;
-        font-size: 8px;
     }
 
     .sobre{
