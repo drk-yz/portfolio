@@ -1,4 +1,4 @@
-/* Configurações gerais */
+/* global */
 
 :root{
     --fundo: #f3f0e9;
@@ -32,7 +32,7 @@ button{
     font: inherit;
 }
 
-/* Cabeçalho */
+/* header */
 
 header{
     width: 100%;
@@ -502,6 +502,128 @@ h2{
     margin-top: auto;
 }
 
+/* Contato */
+
+.contato{
+    display: grid;
+    grid-template-columns: 0.9fr 1.4fr;
+    align-items: center;
+    gap: 45px;
+    padding: 65px 0 75px;
+}
+
+.contato-texto h2{
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.02;
+}
+
+.contato-texto p{
+    max-width: 390px;
+    font-size: 16px;
+}
+
+.contato-links{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin-top: 35px;
+}
+
+.contato-links a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 18px;
+    border-right: 1px solid var(--borda);
+    font-size: 14px;
+}
+
+.contato-links a:first-child{
+    padding-left: 0;
+}
+
+.contato-links a:last-child{
+    border: 0;
+}
+
+.contato-links img{
+    width: 27px;
+    height: 27px;
+}
+
+.contato-visual{
+    min-height: 320px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.contato-foto{
+    width: 88%;
+    height: 300px;
+    margin-left: auto;
+    position: relative;
+    background:
+        linear-gradient(#0003, #0005),
+        url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=85') center/cover;
+    filter: grayscale(1);
+}
+
+.contato-foto p{
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    color: white;
+    font-size: 14px;
+    font-style: italic;
+    text-align: right;
+    line-height: 1.5;
+    filter: none;
+}
+
+.contato-quadrado{
+    position: absolute;
+    width: 85px;
+    height: 75px;
+    background-color: var(--vermelho);
+    top: 15%;
+    left: 0;
+    z-index: 1;
+}
+
+/* Rodapé */
+
+footer{
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--borda);
+    position: relative;
+    overflow: hidden;
+    font-size: 12px;
+}
+
+footer p span{
+    color: var(--vermelho);
+}
+
+.estrela{
+    font-size: 35px;
+    margin-left: auto;
+    margin-right: 70px;
+}
+
+.footer-quadrado{
+    position: absolute;
+    right: -4%;
+    bottom: 0;
+    width: 110px;
+    height: 60px;
+    background-color: var(--vermelho);
+}
+
 /* Responsividade */
 
 @media (max-width: 900px){
@@ -670,6 +792,59 @@ h2{
 
     .projeto-imagem{
         min-height: 165px;
+    }
+
+    .contato{
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 45px 0;
+    }
+
+    .contato-texto h2{
+        font-size: 48px;
+    }
+
+    .contato-links{
+        gap: 15px 0;
+    }
+
+    .contato-links a{
+        padding: 0 10px;
+        font-size: 12px;
+    }
+
+    .contato-links img{
+        width: 22px;
+        height: 22px;
+    }
+
+    .contato-visual{
+        min-height: 245px;
+    }
+
+    .contato-foto{
+        height: 220px;
+        width: 90%;
+    }
+
+    .contato-quadrado{
+        width: 60px;
+        height: 55px;
+    }
+
+    footer{
+        min-height: 65px;
+        font-size: 10px;
+    }
+
+    .estrela{
+        margin-right: 40px;
+        font-size: 25px;
+    }
+
+    .footer-quadrado{
+        width: 45px;
+        right: -5%;
     }
 }
 
